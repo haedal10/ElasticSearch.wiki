@@ -1,1 +1,1 @@
-Logstash/desc
+Logstash

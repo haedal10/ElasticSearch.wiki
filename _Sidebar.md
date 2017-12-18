@@ -1,5 +1,5 @@
-Elasticsearch  
-Kibana  
-Logstash  
-Beats  
-X-Pack
+- Elasticsearch  
+- Kibana  
+- Logstash  
+- Beats  
+- X-Pack

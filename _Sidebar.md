@@ -1,5 +1,5 @@
-Elasticsearch \n
-Kibana\n
-Logstash\n
-Beats\n
+Elasticsearch  
+Kibana  
+Logstash  
+Beats  
 X-Pack
